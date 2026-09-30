@@ -79,6 +79,35 @@ The test level we built for our prototype aims to have a steady progression:
 
 [Office Props](https://assetstore.unity.com/packages/3d/props/interior/office-pack-free-258600)
 
+## Prototyping
 
+This section of our document will be for archiving any ideas we had, and/or for explaining changes/decisions we made throughout the project:
 
+### **Changed ideas:**
+
+- We came to the conclusion that a smooth transition animation for the camera perspective switch is important to have. This transition makes the dimension switch less jarring for players, helping to give them a sense of space and position jumping from 2D to 3D and vice versa. (originally we had the perspective switch as more of a cut, from a 3D camera to a 2D orthographic camera, instead of a fluid transition using one camera)
+
+- We changed the keyboard controls for when the player enters the 2D perspective. Although WASD works for 3D, it is very jarring trying to use W/S to move right or left in a side scrolling view. To fix this, we made is so that the 2D view requires players to move right or left using the D/A keys, which made for much more natural-feeling movement. 
+
+- We locked the X-Axis on the player character when in the 2D perspective. It was fairly disorienting still having the ability to use the W/S keys to move in 3D space while in a 2D view, as there is little depth in the 2D perspective. Accidentally pressing W/S could also cause problems when trying to platform in 2D (by going behind or in front of platforms). By locking the player's X-Axis position, they can no longer accidentally move in 3D space while in the 2D perspective.
+
+- We debated between whether the setting should be in an office or a mansion, but we ultimately went with an office due to the minimal, bland style being easier to prototype compared to a lavish mansion with more visual variety. 
+
+- For some time, we were unsure whether the player would be avoiding lights or crowds of the press reporters. We ended up going with lights, as those were easier to implement and can be more easily telegraphed to the player. 
+
+### **Scrapped ideas:**
+
+- We had the idea to implement a photographer that would track the player's movement. If the player is caught standing still in the path of the photographer's lens, they are stunned by the flash of the camera. We did not have time to add this to our prototype unfortunately. 
+
+- We had intended for the player to have the ability to disable lights, but we ran out of time to add this feature. 
+
+### **Initial ideas:**
+
+- 3D to 2D character concept (includes switching camera perspective)
+- 2D light avoidance concept (stay in the shadows, avoid the light)
+- 3D or 2D fog player-character concept (player controls a cloud of fog to obscure certain objects- they can do things like increase fog density, etc.)
+
+For our prototype, we decided to combine the first two initial ideas we had into one. 
+
+### **Concept Art & Progress Screenshots:**
 
