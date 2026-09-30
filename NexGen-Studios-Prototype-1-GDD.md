@@ -34,7 +34,7 @@ https://stackoverflow.com/questions/39524914/change-the-speed-of-animation-at-ru
 
 https://discussions.unity.com/t/animator-random-delay-when-using-triggers/783101
 
-### **Source for Locking Player Onto Specific Axes (used for 2D player movement)**
+### **Source for Locking Player Axes
 
 https://discussions.unity.com/t/how-to-lock-the-players-position-by-z/112010
 
