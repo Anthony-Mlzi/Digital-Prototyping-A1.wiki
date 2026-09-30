@@ -16,8 +16,6 @@ We hope for players to feel clever and adaptable while solving perspective-based
 
 ## Code Break-Down
 
-!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!SNIPPETS!!!!!!!!!!!!!!!
-
 We coded our prototype on our own, without any existing source code. We did use a few resources however, including:
 
 ### **Sources for Scripting Animations**
@@ -41,8 +39,140 @@ https://discussions.unity.com/t/how-to-lock-the-players-position-by-z/112010
 ### **Code Snippets**
 
 ```C#
+public bool spotted;
 
+public void OnTriggerEnter(Collider collider)
+{
+    if (collider.gameObject.CompareTag("Player") == true)
+    {
+        spotted = true;
+        SceneManager.LoadScene(0);
+    }
+}
 ```
+**Spotlight Collision**
+
+```C#
+    public void HandleMovement(Perspective camera)
+    {
+        // Function to handle all player movement
+        float horizontal = Input.GetAxis("Horizontal");
+        float vertical = Input.GetAxis("Vertical");
+
+        if (camera.swap)
+        {
+            vertical = Input.GetAxis("Horizontal");
+            horizontal = Input.GetAxis("Vertical");
+            transform.position = new Vector3(4, transform.position.y, transform.position.z);
+        }
+        else
+        {
+            horizontal = Input.GetAxis("Horizontal");
+            vertical = Input.GetAxis("Vertical");
+            transform.position = new Vector3(transform.position.x, transform.position.y, transform.position.z);
+        }
+
+            // Calculate movement direction of player
+            moveDirection = new Vector3(horizontal, 0f, vertical).normalized;
+
+        // If player is moving, apply acceleration
+        if (horizontal != 0 || vertical != 0)
+        {
+            isMoving = true;
+
+            // calculate acceleration
+            moveSpeed += acceleration * Time.deltaTime;
+
+            // Cap move speed
+            if (moveSpeed > 8)
+            {
+                moveSpeed = 8;
+            }
+        }
+        else
+        {
+            //Reset all acceleration if player stops moving
+
+            isMoving = false;
+
+            acceleration = 15f;
+
+            moveSpeed = 2f;
+        }
+
+        // translate all player movement compenents into character controller
+        transform.Translate(moveDirection * moveSpeed * Time.deltaTime);
+
+        if (Input.GetKeyDown("space") && isGrounded)
+        {
+            moveSpeed -= 6f;
+
+            Debug.Log("JUMP");
+
+            rb.AddForce(Vector3.up * jumpSpeed);
+        }
+    }
+    public void OnCollisionEnter(Collision collision)
+    {
+        if (collision.gameObject.CompareTag("Ground"))
+        {
+            isGrounded = true;
+        }
+    }
+
+    public void OnCollisionExit(Collision collision)
+    {
+        if (collision.gameObject.CompareTag("Ground"))
+        {
+            isGrounded = false;
+        }
+    }
+```
+**Player Controller Movement**
+
+```C#
+    //If the player collides with a game object with the tag "2DSwitcher", call the CameraTransition2D function
+    //and switch the swap variable to true, allowing for the 2D perspective axis lock to be applied.
+    //If the player collides with a game object with the tag "3DSwitcher", call the CameraTransition3D function
+    //and switch the swap variable to false, to ensure the 2D perspective axis lock does not stay active while in 3D.
+    private void OnTriggerEnter(Collider other)
+    {
+        if (other.gameObject.tag == "2DSwitcher")
+        {
+            Debug.Log("Switch2D");
+
+            swap = true;
+
+            CameraTransition2D(player);
+        }
+        else if (other.gameObject.tag == "3DSwitcher")
+        {
+            Debug.Log("Switch3D");
+
+            swap = false;
+
+            CameraTransition3D(player);
+        }
+    }
+
+    //The 2D function will play the camera transition animation at 0.6x speed using the speed multiplier
+    //affected by the float parameter transitionSpeed. The 3D function will play the camera transition animation
+    //at -0.6x speed, so that the animation is reversed and the camera will return to its 3D view (behind the player character).
+    //Using normalizedTime, the 3D transition plays the animation starting at the end (1.0f).
+    public void CameraTransition2D(Movement player)
+    {
+        cameraTransition.SetFloat("transitionSpeed", 0.60f);
+        cameraTransition.Play("CameraSmoothTransition", 0, 0.0f);
+           
+    }
+    
+    public void CameraTransition3D(Movement player)
+    {
+        cameraTransition.SetFloat("transitionSpeed", -0.60f);
+        cameraTransition.Play("CameraSmoothTransition", 0, 1.0f);
+    }
+```
+**Camera Transition Animation Trigger**
 
 ## Worldbuilding
 
