@@ -111,3 +111,7 @@ For our prototype, we decided to combine the first two initial ideas we had into
 
 ### **Concept Art & Progress Screenshots:**
 
+![Character Concept Art](/Digital-Prototyping-A1/DocumentationPhotos/Character_Concept_Art.png)
+
+
+
