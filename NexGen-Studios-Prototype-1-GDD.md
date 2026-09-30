@@ -38,6 +38,12 @@ https://discussions.unity.com/t/animator-random-delay-when-using-triggers/783101
 
 https://discussions.unity.com/t/how-to-lock-the-players-position-by-z/112010
 
+### **Code Snippets**
+
+```C#
+
+```
+
 ## Worldbuilding
 
 >_"In the very near future, mega-corporations have been getting up to tomfoolery. One corporation in particular has stolen all the content on the Internet, and is now reselling that content at absurd prices. What greedy scalpers! The press is now swarming this corporation, known as GateKorper, in search of answers (and justice)._
