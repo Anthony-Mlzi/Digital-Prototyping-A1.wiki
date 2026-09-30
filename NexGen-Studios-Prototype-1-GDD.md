@@ -111,7 +111,21 @@ For our prototype, we decided to combine the first two initial ideas we had into
 
 ### **Concept Art & Progress Screenshots:**
 
-![Character Concept Art](/Digital-Prototyping-A1/DocumentationPhotos/Character_Concept_Art.png)
+<img width="744" height="634" alt="Character_Concept_Art" src="https://github.com/user-attachments/assets/a8b37a0a-d45d-4467-8cd9-aaa237186366" />
+
+**Player Character Concept Art**
 
 
+<img width="1398" height="437" alt="Level_Concept_Art" src="https://github.com/user-attachments/assets/6c1ec4af-83e5-49f9-aebe-36bab654d3c6" />
 
+**Level Concept Art (showcasing 2D platforms)**
+
+
+<img width="701" height="473" alt="Level_Prototype1" src="https://github.com/user-attachments/assets/8102e959-1729-4f32-9ab9-ba4f726959eb" />
+
+**Unity Prototype Screenshot 1 (basic 2D/3D pillar triggers)**
+
+
+<img width="1666" height="886" alt="Level_Prototype2" src="https://github.com/user-attachments/assets/391316b5-8dfd-46a7-a00c-7f9dfcbe99f4" />
+
+**Unity Prototype Screenshot 2 (updated lighting and added spotlights to avoid)**
