@@ -12,7 +12,7 @@ Our vision for this prototype is to test the limits of what is possible with per
 ## Main Goals
 Through our prototype, we wish to push ourselves by creating an interesting take on the platforming genre, testing our skills in perspective switching and platformer design. Though there have been plenty of platforming games that take place in either 3D or 2D, we aim to combine the two dimensions. Players will have to constantly adjust to the different perspectives, and each dimension will involve certain unique obstacles that the other lacks. We are trying to answer the question of if careful platforming (where players must avoid various obstacles) can have fun and creative level design through a perspective switching mechanic.
 
-We hope for players to feel clever and adaptable while solving perspective-based platforming puzzles in order to get to the end of our test level.
+**We hope for players to feel clever and adaptable while solving perspective-based platforming puzzles in order to get to the end of our test level.**
 
 ## Code Break-Down
 
