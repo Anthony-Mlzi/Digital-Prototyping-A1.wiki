@@ -36,6 +36,10 @@ https://discussions.unity.com/t/animator-random-delay-when-using-triggers/783101
 
 https://discussions.unity.com/t/how-to-lock-the-players-position-by-z/112010
 
+### **Source for How to Use OnTriggerEnter**
+
+(Applications of Game Engines (GAME-10009) Lab #3)
+
 ### **Code Snippets**
 
 ```C#
